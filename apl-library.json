@@ -3,7 +3,7 @@
  "package": "xsdata",
  "version": "1.0.0",
  "title": "مكتبة xsdata للغة APL",
- "description": "مكتبة xsdata للغة APL. كلمات عربية للغة APL تلف حزمة xsdata.",
+ "description": "توليد أصناف بايثون من مخطّطات XML بأسماء عربية: التوليد والتحليل.",
  "entry": "xsdata_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
